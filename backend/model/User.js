@@ -26,6 +26,9 @@ const UserSchema = new Schema({
   phone: {
     type: String,
   },
+  nickname: {
+    type: String,
+  },
 });
 
 module.exports = User = mongoose.model("users", UserSchema);
