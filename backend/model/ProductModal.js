@@ -18,6 +18,9 @@ const ProductSchema = new Schema({
   brand: {
     type: String,
   },
+  sku: {
+    type: String,
+  },
   items: [
     {
       product_id: {
