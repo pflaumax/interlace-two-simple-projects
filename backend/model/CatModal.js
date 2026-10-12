@@ -17,6 +17,9 @@ const CategorySchema = new Schema({
   color: {
     type: String,
   },
+  slug: {
+    type: String,
+  },
 });
 
 module.exports = Category = mongoose.model("category", CategorySchema);
