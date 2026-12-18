@@ -14,7 +14,7 @@ router.post("/register", async (req, res) => {
 
   const isUserExist = await User.findOne({ email: req.body.email });
   if (isUserExist) {
-    return res.status(400).send("user exist");
+    return res.status(400).send("user already exists");
   }
 
   const salt = await bcrypt.genSalt(10);
